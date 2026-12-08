@@ -210,110 +210,16 @@
 <header>
   <h1>🏠 ბინების მონიტორინგი</h1>
   <div class="meta">
-    ბოლო განახლება: <strong>2026-12-08 01:15</strong>
-    <span class="badge">დღის განახლება (12:00)</span><br />
-    წყაროები: ss.ge, myhome.ge, korter.ge (თბილისი) · ახალი განცხადებები 00:00-დან<br />
+    ბოლო განახლება: <strong>2026-12-08 08:06</strong>
+    <span class="badge">საღამოს განახლება (19:00)</span><br />
+    წყაროები: ss.ge, myhome.ge, korter.ge (თბილისი) · ახალი განცხადებები 12:00-დან<br />
     ავტომატურად განახლდება 00:00-ზე (გასუფთავება), 12:00-სა და 19:00-ზე
   </div>
 </header>
 <div class="warning">⚠️ ვერ დამუშავდა: ss.ge (დროებითი შეცდომა)</div>
 <main>
-<div class="filters">
-  <div>
-    <label for="f-district">რაიონი</label>
-    <select id="f-district">
-      <option value="">ყველა</option>
-      <option value="ვაზისუბანი">ვაზისუბანი</option>
-<option value="მთაწმინდა">მთაწმინდა</option>
-<option value="საბურთალო">საბურთალო</option>
-<option value="სამგორი">სამგორი</option>
-<option value="სოლოლაკი">სოლოლაკი</option>
-    </select>
-  </div>
-  <div>
-    <label for="f-area-min">ფართობი, დან (მ²)</label>
-    <input id="f-area-min" type="number" min="0" placeholder="0" />
-  </div>
-  <div>
-    <label for="f-area-max">ფართობი, მდე (მ²)</label>
-    <input id="f-area-max" type="number" min="0" placeholder="500" />
-  </div>
-  <div>
-    <label for="f-price-min">ფასი, დან ($)</label>
-    <input id="f-price-min" type="number" min="0" placeholder="0" />
-  </div>
-  <div>
-    <label for="f-price-max">ფასი, მდე ($)</label>
-    <input id="f-price-max" type="number" min="0" placeholder="500000" />
-  </div>
-  <div class="reset-wrap">
-    <button id="f-reset" type="button">გასუფთავება</button>
-  </div>
-</div>
-<div class="count">სულ <span id="visible-count">7</span> / 7 განცხადება, დალაგებულია ფართობის ზრდადობით</div><div class="grid"><a class="card" href="https://www.myhome.ge/en/real-estate/26681723/" target="_blank" rel="noopener" data-district="საბურთალო" data-area="40.0" data-price="75000">
-  <div class="top-row">
-    <div class="area">40 მ²</div>
-    <span class="market-tag market">საბაზრო ფასი</span>
-  </div>
-  <div class="district">📍 საბურთალო</div>
-  <div class="price">75 000$</div>
-  <div class="psqm">≈ 1 875$ / მ²</div>
-  <div class="details"><span>ოთახები N/A · 10/12 სართ.</span><span>myhome.ge</span></div>
-</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/white-square-varketili-3/1114485" target="_blank" rel="noopener" data-district="სამგორი" data-area="54.6" data-price="82000.0">
-  <div class="top-row">
-    <div class="area">54.6 მ²</div>
-    <span class="market-tag high">📈 მაღალი ფასი</span>
-  </div>
-  <div class="district">📍 სამგორი</div>
-  <div class="price">82 000$</div>
-  <div class="psqm">≈ 1 502$ / მ²</div>
-  <div class="details"><span>3 ოთახი · 3/10 სართ.</span><span>korter.ge</span></div>
-</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/skhva-ubani/1114459" target="_blank" rel="noopener" data-district="საბურთალო" data-area="55.0" data-price="70000.0">
-  <div class="top-row">
-    <div class="area">55 მ²</div>
-    <span class="market-tag low">📉 დაბალი ფასი</span>
-  </div>
-  <div class="district">📍 საბურთალო</div>
-  <div class="price">70 000$</div>
-  <div class="psqm">≈ 1 273$ / მ²</div>
-  <div class="details"><span>2 ოთახი · 16/32 სართ.</span><span>korter.ge</span></div>
-</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/800390" target="_blank" rel="noopener" data-district="მთაწმინდა" data-area="100.0" data-price="300000.0">
-  <div class="top-row">
-    <div class="area">100 მ²</div>
-    <span class="market-tag market">საბაზრო ფასი</span>
-  </div>
-  <div class="district">📍 მთაწმინდა</div>
-  <div class="price">300 000$</div>
-  <div class="psqm">≈ 3 000$ / მ²</div>
-  <div class="details"><span>2 ოთახი · 8/11 სართ.</span><span>korter.ge</span></div>
-</a><a class="card" href="https://www.myhome.ge/en/real-estate/24238509/" target="_blank" rel="noopener" data-district="სოლოლაკი" data-area="120.0" data-price="350000">
-  <div class="top-row">
-    <div class="area">120 მ²</div>
-    <span class="market-tag unknown">მონაცემი არასაკმარისია</span>
-  </div>
-  <div class="district">📍 სოლოლაკი</div>
-  <div class="price">350 000$</div>
-  <div class="psqm">≈ 2 917$ / მ²</div>
-  <div class="details"><span>ოთახები N/A · 2/2 სართ.</span><span>myhome.ge</span></div>
-</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1095449" target="_blank" rel="noopener" data-district="საბურთალო" data-area="140.0" data-price="185000.0">
-  <div class="top-row">
-    <div class="area">140 მ²</div>
-    <span class="market-tag low">📉 დაბალი ფასი</span>
-  </div>
-  <div class="district">📍 საბურთალო</div>
-  <div class="price">185 000$</div>
-  <div class="psqm">≈ 1 321$ / მ²</div>
-  <div class="details"><span>4 ოთახი · 9/10 სართ.</span><span>korter.ge</span></div>
-</a><a class="card" href="https://www.myhome.ge/en/real-estate/26756050/" target="_blank" rel="noopener" data-district="ვაზისუბანი" data-area="1386.0" data-price="280000">
-  <div class="top-row">
-    <div class="area">1386 მ²</div>
-    <span class="market-tag unknown">მონაცემი არასაკმარისია</span>
-  </div>
-  <div class="district">📍 ვაზისუბანი</div>
-  <div class="price">280 000$</div>
-  <div class="psqm">≈ 202$ / მ²</div>
-  <div class="details"><span>ოთახები N/A</span><span>myhome.ge</span></div>
-</a></div>
+
+<div class="empty">ახალი განცხადება ვერ მოიძებნა.</div>
 </main>
 <footer>დემო/პირადი გამოყენებისთვის · მონაცემები არ ინახება წინა დღეებიდან · ფასი საბაზროსთან შედარებულია რაიონის მედიანურ მ²-ფასთან</footer>
 <script>
