@@ -210,16 +210,951 @@
 <header>
   <h1>🏠 ბინების მონიტორინგი</h1>
   <div class="meta">
-    ბოლო განახლება: <strong>2026-12-29 06:39</strong>
-    <span class="badge">დღის დასაწყისი (00:00) — გასუფთავებულია</span><br />
-    წყაროები: ss.ge, myhome.ge, korter.ge (თბილისი) · ახალი განცხადებები 06:39-დან<br />
+    ბოლო განახლება: <strong>2026-12-29 20:07</strong>
+    <span class="badge">დღის განახლება (12:00)</span><br />
+    წყაროები: ss.ge, myhome.ge, korter.ge (თბილისი) · ახალი განცხადებები 00:00-დან<br />
     ავტომატურად განახლდება 00:00-ზე (გასუფთავება), 12:00-სა და 19:00-ზე
   </div>
 </header>
-
+<div class="warning">⚠️ ვერ დამუშავდა: ss.ge (დროებითი შეცდომა), myhome.ge (დროებითი შეცდომა)</div>
 <main>
-
-<div class="empty">ახალი განცხადება ვერ მოიძებნა.</div>
+<div class="filters">
+  <div>
+    <label for="f-district">რაიონი</label>
+    <select id="f-district">
+      <option value="">ყველა</option>
+      <option value="გლდანი">გლდანი</option>
+<option value="დიდუბე">დიდუბე</option>
+<option value="ვაკე">ვაკე</option>
+<option value="ისანი">ისანი</option>
+<option value="კრწანისი">კრწანისი</option>
+<option value="მთაწმინდა">მთაწმინდა</option>
+<option value="ნაძალადევი">ნაძალადევი</option>
+<option value="საბურთალო">საბურთალო</option>
+<option value="ჩუღურეთი">ჩუღურეთი</option>
+    </select>
+  </div>
+  <div>
+    <label for="f-area-min">ფართობი, დან (მ²)</label>
+    <input id="f-area-min" type="number" min="0" placeholder="0" />
+  </div>
+  <div>
+    <label for="f-area-max">ფართობი, მდე (მ²)</label>
+    <input id="f-area-max" type="number" min="0" placeholder="500" />
+  </div>
+  <div>
+    <label for="f-price-min">ფასი, დან ($)</label>
+    <input id="f-price-min" type="number" min="0" placeholder="0" />
+  </div>
+  <div>
+    <label for="f-price-max">ფასი, მდე ($)</label>
+    <input id="f-price-max" type="number" min="0" placeholder="500000" />
+  </div>
+  <div class="reset-wrap">
+    <button id="f-reset" type="button">გასუფთავება</button>
+  </div>
+</div>
+<div class="count">სულ <span id="visible-count">100</span> / 100 განცხადება, დალაგებულია ფართობის ზრდადობით</div><div class="grid"><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/943939" target="_blank" rel="noopener" data-district="საბურთალო" data-area="22.0" data-price="27500.0">
+  <div class="top-row">
+    <div class="area">22 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">27 500$</div>
+  <div class="psqm">≈ 1 250$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/2 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173687" target="_blank" rel="noopener" data-district="ისანი" data-area="27.64" data-price="127144.0">
+  <div class="top-row">
+    <div class="area">27.64 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">127 144$</div>
+  <div class="psqm">≈ 4 600$ / მ²</div>
+  <div class="details"><span>1 ოთახი · 3/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1169339" target="_blank" rel="noopener" data-district="ნაძალადევი" data-area="34.0" data-price="78000.0">
+  <div class="top-row">
+    <div class="area">34 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ნაძალადევი</div>
+  <div class="price">78 000$</div>
+  <div class="psqm">≈ 2 294$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 3/9 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173746" target="_blank" rel="noopener" data-district="ისანი" data-area="35.34" data-price="85383.0">
+  <div class="top-row">
+    <div class="area">35.34 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">85 383$</div>
+  <div class="psqm">≈ 2 416$ / მ²</div>
+  <div class="details"><span>1 ოთახი · 24/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173739" target="_blank" rel="noopener" data-district="ისანი" data-area="35.54" data-price="94181.0">
+  <div class="top-row">
+    <div class="area">35.54 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">94 181$</div>
+  <div class="psqm">≈ 2 650$ / მ²</div>
+  <div class="details"><span>1 ოთახი · 6/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/archi-horizon-tbilisi/gegmarebebi/87756" target="_blank" rel="noopener" data-district="კრწანისი" data-area="36.2" data-price="">
+  <div class="top-row">
+    <div class="area">36.2 მ²</div>
+    <span class="market-tag unknown">მონაცემი არასაკმარისია</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">ფასი შეთანხმებით</div>
+  <div class="psqm"></div>
+  <div class="details"><span>1 ოთახი · 2/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bloki-a/987169" target="_blank" rel="noopener" data-district="ისანი" data-area="38.0" data-price="69500.0">
+  <div class="top-row">
+    <div class="area">38 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">69 500$</div>
+  <div class="psqm">≈ 1 829$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 11/15 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/monolith-dighomi-city/1173895" target="_blank" rel="noopener" data-district="საბურთალო" data-area="38.1" data-price="48387.0">
+  <div class="top-row">
+    <div class="area">38.1 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">48 387$</div>
+  <div class="psqm">≈ 1 270$ / მ²</div>
+  <div class="details"><span>1 ოთახი · 7/7 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/sakeni/1173733" target="_blank" rel="noopener" data-district="საბურთალო" data-area="38.16" data-price="137376.0">
+  <div class="top-row">
+    <div class="area">38.16 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">137 376$</div>
+  <div class="psqm">≈ 3 600$ / მ²</div>
+  <div class="details"><span>1 ოთახი · 18/37 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/az-river/1127789" target="_blank" rel="noopener" data-district="ისანი" data-area="38.5" data-price="74100.0">
+  <div class="top-row">
+    <div class="area">38.5 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">74 100$</div>
+  <div class="psqm">≈ 1 925$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 4/11 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/idea-panorama/1173864" target="_blank" rel="noopener" data-district="ვაკე" data-area="39.1" data-price="90000.0">
+  <div class="top-row">
+    <div class="area">39.1 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">90 000$</div>
+  <div class="psqm">≈ 2 302$ / მ²</div>
+  <div class="details"><span>1 ოთახი · 3/13 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/860346" target="_blank" rel="noopener" data-district="საბურთალო" data-area="45.0" data-price="76000.0">
+  <div class="top-row">
+    <div class="area">45 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">76 000$</div>
+  <div class="psqm">≈ 1 689$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 5/8 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/monolith-new-depo/1173892" target="_blank" rel="noopener" data-district="ნაძალადევი" data-area="46.7" data-price="64120.0">
+  <div class="top-row">
+    <div class="area">46.7 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ნაძალადევი</div>
+  <div class="price">64 120$</div>
+  <div class="psqm">≈ 1 373$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 1/6 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173699" target="_blank" rel="noopener" data-district="ისანი" data-area="47.13" data-price="235650.0">
+  <div class="top-row">
+    <div class="area">47.13 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">235 650$</div>
+  <div class="psqm">≈ 5 000$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 5/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1063455" target="_blank" rel="noopener" data-district="ჩუღურეთი" data-area="47.45" data-price="102000.0">
+  <div class="top-row">
+    <div class="area">47.45 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ჩუღურეთი</div>
+  <div class="price">102 000$</div>
+  <div class="psqm">≈ 2 150$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 2/2 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1171303" target="_blank" rel="noopener" data-district="ჩუღურეთი" data-area="50.0" data-price="82500.0">
+  <div class="top-row">
+    <div class="area">50 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ჩუღურეთი</div>
+  <div class="price">82 500$</div>
+  <div class="psqm">≈ 1 650$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 5/7 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1172242" target="_blank" rel="noopener" data-district="დიდუბე" data-area="50.0" data-price="148000.0">
+  <div class="top-row">
+    <div class="area">50 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">148 000$</div>
+  <div class="psqm">≈ 2 960$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 10/11 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1135422" target="_blank" rel="noopener" data-district="მთაწმინდა" data-area="50.0" data-price="102500.0">
+  <div class="top-row">
+    <div class="area">50 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 მთაწმინდა</div>
+  <div class="price">102 500$</div>
+  <div class="psqm">≈ 2 050$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 15/20 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/krtsanisi-resort-residence/1173865" target="_blank" rel="noopener" data-district="კრწანისი" data-area="51.1" data-price="155000.0">
+  <div class="top-row">
+    <div class="area">51.1 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">155 000$</div>
+  <div class="psqm">≈ 3 033$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/7 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/archi-panorama-tbilisi/gegmarebebi/90070" target="_blank" rel="noopener" data-district="საბურთალო" data-area="51.3" data-price="">
+  <div class="top-row">
+    <div class="area">51.3 მ²</div>
+    <span class="market-tag unknown">მონაცემი არასაკმარისია</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">ფასი შეთანხმებით</div>
+  <div class="psqm"></div>
+  <div class="details"><span>2 ოთახი</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/lisi-green-town/784807" target="_blank" rel="noopener" data-district="საბურთალო" data-area="52.0" data-price="178000.0">
+  <div class="top-row">
+    <div class="area">52 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">178 000$</div>
+  <div class="psqm">≈ 3 423$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/gardani/1173786" target="_blank" rel="noopener" data-district="გლდანი" data-area="52.65" data-price="84767.0">
+  <div class="top-row">
+    <div class="area">52.65 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 გლდანი</div>
+  <div class="price">84 767$</div>
+  <div class="psqm">≈ 1 610$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 13/37 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/709101" target="_blank" rel="noopener" data-district="კრწანისი" data-area="52.9" data-price="95000.0">
+  <div class="top-row">
+    <div class="area">52.9 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">95 000$</div>
+  <div class="psqm">≈ 1 796$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 7/12 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173694" target="_blank" rel="noopener" data-district="ისანი" data-area="53.16" data-price="244536.0">
+  <div class="top-row">
+    <div class="area">53.16 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">244 536$</div>
+  <div class="psqm">≈ 4 600$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 4/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/m2-at-mirtskhulava/1154486" target="_blank" rel="noopener" data-district="დიდუბე" data-area="53.9" data-price="140000.0">
+  <div class="top-row">
+    <div class="area">53.9 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">140 000$</div>
+  <div class="psqm">≈ 2 597$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 21/23 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/figurebi-jikiaze/1173247" target="_blank" rel="noopener" data-district="ვაკე" data-area="54.0" data-price="132300.0">
+  <div class="top-row">
+    <div class="area">54 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">132 300$</div>
+  <div class="psqm">≈ 2 450$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 14/27 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/libretto-by-biograpi/1173792" target="_blank" rel="noopener" data-district="ვაკე" data-area="54.59" data-price="261814.0">
+  <div class="top-row">
+    <div class="area">54.59 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">261 814$</div>
+  <div class="psqm">≈ 4 796$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 8/15 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/new-french-district/1102145" target="_blank" rel="noopener" data-district="გლდანი" data-area="55.0" data-price="92000.0">
+  <div class="top-row">
+    <div class="area">55 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 გლდანი</div>
+  <div class="price">92 000$</div>
+  <div class="psqm">≈ 1 673$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 20/21 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/monolith-new-depo/1173893" target="_blank" rel="noopener" data-district="ნაძალადევი" data-area="55.7" data-price="81100.0">
+  <div class="top-row">
+    <div class="area">55.7 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ნაძალადევი</div>
+  <div class="price">81 100$</div>
+  <div class="psqm">≈ 1 456$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 16/16 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/gardani/1173787" target="_blank" rel="noopener" data-district="გლდანი" data-area="55.84" data-price="87670.0">
+  <div class="top-row">
+    <div class="area">55.84 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 გლდანი</div>
+  <div class="price">87 670$</div>
+  <div class="psqm">≈ 1 570$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 13/37 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173686" target="_blank" rel="noopener" data-district="ისანი" data-area="56.51" data-price="237342.0">
+  <div class="top-row">
+    <div class="area">56.51 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">237 342$</div>
+  <div class="psqm">≈ 4 200$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 3/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/chantan-by-biograpi/1173753" target="_blank" rel="noopener" data-district="დიდუბე" data-area="57.01" data-price="145376.0">
+  <div class="top-row">
+    <div class="area">57.01 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">145 376$</div>
+  <div class="psqm">≈ 2 550$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 3/8 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173681" target="_blank" rel="noopener" data-district="ისანი" data-area="57.22" data-price="228880.0">
+  <div class="top-row">
+    <div class="area">57.22 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">228 880$</div>
+  <div class="psqm">≈ 4 000$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/gardani/1173789" target="_blank" rel="noopener" data-district="გლდანი" data-area="57.84" data-price="91966.0">
+  <div class="top-row">
+    <div class="area">57.84 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 გლდანი</div>
+  <div class="price">91 966$</div>
+  <div class="psqm">≈ 1 590$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 15/37 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/white-square-jikia/1146099" target="_blank" rel="noopener" data-district="ვაკე" data-area="58.0" data-price="148000.0">
+  <div class="top-row">
+    <div class="area">58 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">148 000$</div>
+  <div class="psqm">≈ 2 552$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 14/19 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1121393" target="_blank" rel="noopener" data-district="ვაკე" data-area="58.0" data-price="139200.0">
+  <div class="top-row">
+    <div class="area">58 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">139 200$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 6/12 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/libretto-by-biograpi/1173791" target="_blank" rel="noopener" data-district="ვაკე" data-area="58.43" data-price="274498.0">
+  <div class="top-row">
+    <div class="area">58.43 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">274 498$</div>
+  <div class="psqm">≈ 4 698$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 7/15 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/chantan-by-biograpi/1173747" target="_blank" rel="noopener" data-district="დიდუბე" data-area="59.03" data-price="141672.0">
+  <div class="top-row">
+    <div class="area">59.03 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">141 672$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/8 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1172089" target="_blank" rel="noopener" data-district="ჩუღურეთი" data-area="60.0" data-price="105000.0">
+  <div class="top-row">
+    <div class="area">60 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ჩუღურეთი</div>
+  <div class="price">105 000$</div>
+  <div class="psqm">≈ 1 750$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 1/1 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1169336" target="_blank" rel="noopener" data-district="ვაკე" data-area="60.0" data-price="129000.0">
+  <div class="top-row">
+    <div class="area">60 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">129 000$</div>
+  <div class="psqm">≈ 2 150$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 9/12 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/chantan-by-biograpi/1173750" target="_blank" rel="noopener" data-district="დიდუბე" data-area="60.7" data-price="136575.0">
+  <div class="top-row">
+    <div class="area">60.7 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">136 575$</div>
+  <div class="psqm">≈ 2 250$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 3/18 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173782" target="_blank" rel="noopener" data-district="კრწანისი" data-area="60.75" data-price="152695.0">
+  <div class="top-row">
+    <div class="area">60.75 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">152 695$</div>
+  <div class="psqm">≈ 2 513$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 23/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/axis-avlabari/1173871" target="_blank" rel="noopener" data-district="ისანი" data-area="60.8" data-price="119272.0">
+  <div class="top-row">
+    <div class="area">60.8 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">119 272$</div>
+  <div class="psqm">≈ 1 962$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 9/10 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173741" target="_blank" rel="noopener" data-district="ისანი" data-area="62.99" data-price="151176.0">
+  <div class="top-row">
+    <div class="area">62.99 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">151 176$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 9/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173735" target="_blank" rel="noopener" data-district="ისანი" data-area="63.62" data-price="152688.0">
+  <div class="top-row">
+    <div class="area">63.62 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">152 688$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 36/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/balavari-lisi/1144560" target="_blank" rel="noopener" data-district="ვაკე" data-area="64.0" data-price="126000.0">
+  <div class="top-row">
+    <div class="area">64 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">126 000$</div>
+  <div class="psqm">≈ 1 969$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 9/12 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/matiani/1173761" target="_blank" rel="noopener" data-district="დიდუბე" data-area="64.27" data-price="141394.0">
+  <div class="top-row">
+    <div class="area">64.27 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">141 394$</div>
+  <div class="psqm">≈ 2 200$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 13/32 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/isani-park/1173852" target="_blank" rel="noopener" data-district="ისანი" data-area="64.9" data-price="90860.0">
+  <div class="top-row">
+    <div class="area">64.9 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">90 860$</div>
+  <div class="psqm">≈ 1 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 16/30 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/monolith-city/1168022" target="_blank" rel="noopener" data-district="კრწანისი" data-area="65.0" data-price="115000.0">
+  <div class="top-row">
+    <div class="area">65 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">115 000$</div>
+  <div class="psqm">≈ 1 769$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 5/15 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/sakeni/1173872" target="_blank" rel="noopener" data-district="საბურთალო" data-area="65.0" data-price="193200.0">
+  <div class="top-row">
+    <div class="area">65 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">193 200$</div>
+  <div class="psqm">≈ 2 972$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 14/37 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173785" target="_blank" rel="noopener" data-district="კრწანისი" data-area="65.05" data-price="161000.0">
+  <div class="top-row">
+    <div class="area">65.05 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">161 000$</div>
+  <div class="psqm">≈ 2 475$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 24/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/chantan-by-biograpi/1173748" target="_blank" rel="noopener" data-district="დიდუბე" data-area="65.82" data-price="157968.0">
+  <div class="top-row">
+    <div class="area">65.82 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">157 968$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/8 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1058524" target="_blank" rel="noopener" data-district="მთაწმინდა" data-area="66.0" data-price="110000.0">
+  <div class="top-row">
+    <div class="area">66 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 მთაწმინდა</div>
+  <div class="price">110 000$</div>
+  <div class="psqm">≈ 1 667$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 9/9 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/monolith-green-city/1173848" target="_blank" rel="noopener" data-district="კრწანისი" data-area="67.0" data-price="125000.0">
+  <div class="top-row">
+    <div class="area">67 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">125 000$</div>
+  <div class="psqm">≈ 1 866$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 5/12 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/matiani/1173758" target="_blank" rel="noopener" data-district="დიდუბე" data-area="67.77" data-price="130950.0">
+  <div class="top-row">
+    <div class="area">67.77 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">130 950$</div>
+  <div class="psqm">≈ 1 932$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 6/32 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173743" target="_blank" rel="noopener" data-district="ისანი" data-area="67.79" data-price="135746.0">
+  <div class="top-row">
+    <div class="area">67.79 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">135 746$</div>
+  <div class="psqm">≈ 2 002$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 6/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173770" target="_blank" rel="noopener" data-district="კრწანისი" data-area="69.2" data-price="155700.0">
+  <div class="top-row">
+    <div class="area">69.2 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">155 700$</div>
+  <div class="psqm">≈ 2 250$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 4/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173742" target="_blank" rel="noopener" data-district="ისანი" data-area="69.72" data-price="167328.0">
+  <div class="top-row">
+    <div class="area">69.72 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">167 328$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 31/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1001817" target="_blank" rel="noopener" data-district="ისანი" data-area="70.0" data-price="118000.0">
+  <div class="top-row">
+    <div class="area">70 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">118 000$</div>
+  <div class="psqm">≈ 1 686$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 4/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/krtsanisi-grande/1173684" target="_blank" rel="noopener" data-district="კრწანისი" data-area="70.0" data-price="133000.0">
+  <div class="top-row">
+    <div class="area">70 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">133 000$</div>
+  <div class="psqm">≈ 1 900$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 3/10 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/matiani/1173756" target="_blank" rel="noopener" data-district="დიდუბე" data-area="70.12" data-price="126380.0">
+  <div class="top-row">
+    <div class="area">70.12 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">126 380$</div>
+  <div class="psqm">≈ 1 802$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 8/32 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173685" target="_blank" rel="noopener" data-district="ისანი" data-area="70.54" data-price="282160.0">
+  <div class="top-row">
+    <div class="area">70.54 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">282 160$</div>
+  <div class="psqm">≈ 4 000$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bochorma-street-by-index/1173867" target="_blank" rel="noopener" data-district="ისანი" data-area="70.65" data-price="140000.0">
+  <div class="top-row">
+    <div class="area">70.65 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">140 000$</div>
+  <div class="psqm">≈ 1 982$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 9/20 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173737" target="_blank" rel="noopener" data-district="ისანი" data-area="71.26" data-price="171024.0">
+  <div class="top-row">
+    <div class="area">71.26 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">171 024$</div>
+  <div class="psqm">≈ 2 400$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 36/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/chantan-by-biograpi/1173755" target="_blank" rel="noopener" data-district="დიდუბე" data-area="71.45" data-price="157190.0">
+  <div class="top-row">
+    <div class="area">71.45 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">157 190$</div>
+  <div class="psqm">≈ 2 200$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 12/18 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173705" target="_blank" rel="noopener" data-district="ისანი" data-area="71.78" data-price="358900.0">
+  <div class="top-row">
+    <div class="area">71.78 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">358 900$</div>
+  <div class="psqm">≈ 5 000$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 5/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/krtsanisi-resort-residence/1017646" target="_blank" rel="noopener" data-district="კრწანისი" data-area="76.0" data-price="280000.0">
+  <div class="top-row">
+    <div class="area">76 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">280 000$</div>
+  <div class="psqm">≈ 3 684$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 2/7 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/981122" target="_blank" rel="noopener" data-district="კრწანისი" data-area="76.67" data-price="270000.0">
+  <div class="top-row">
+    <div class="area">76.67 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">270 000$</div>
+  <div class="psqm">≈ 3 522$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 3/3 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/m³-saburtalo/1167904" target="_blank" rel="noopener" data-district="საბურთალო" data-area="78.0" data-price="170000.0">
+  <div class="top-row">
+    <div class="area">78 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">170 000$</div>
+  <div class="psqm">≈ 2 179$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 2/10 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/axis-avlabari/1173870" target="_blank" rel="noopener" data-district="ისანი" data-area="79.0" data-price="157041.0">
+  <div class="top-row">
+    <div class="area">79 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">157 041$</div>
+  <div class="psqm">≈ 1 988$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 9/10 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173700" target="_blank" rel="noopener" data-district="ისანი" data-area="79.63" data-price="398150.0">
+  <div class="top-row">
+    <div class="area">79.63 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">398 150$</div>
+  <div class="psqm">≈ 5 000$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 5/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/monolith-ethno-city/1173898" target="_blank" rel="noopener" data-district="კრწანისი" data-area="81.2" data-price="121800.0">
+  <div class="top-row">
+    <div class="area">81.2 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">121 800$</div>
+  <div class="psqm">≈ 1 500$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 1/6 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/axis-avlabari/1173868" target="_blank" rel="noopener" data-district="ისანი" data-area="82.7" data-price="164396.0">
+  <div class="top-row">
+    <div class="area">82.7 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">164 396$</div>
+  <div class="psqm">≈ 1 988$ / მ²</div>
+  <div class="details"><span>2 ოთახი · 9/10 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1025743" target="_blank" rel="noopener" data-district="ვაკე" data-area="83.0" data-price="174300.0">
+  <div class="top-row">
+    <div class="area">83 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">174 300$</div>
+  <div class="psqm">≈ 2 100$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 2/10 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173780" target="_blank" rel="noopener" data-district="კრწანისი" data-area="83.8" data-price="197768.0">
+  <div class="top-row">
+    <div class="area">83.8 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">197 768$</div>
+  <div class="psqm">≈ 2 360$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 16/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/king-david-residences/1104468" target="_blank" rel="noopener" data-district="საბურთალო" data-area="90.0" data-price="330000.0">
+  <div class="top-row">
+    <div class="area">90 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">330 000$</div>
+  <div class="psqm">≈ 3 667$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 12/32 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173778" target="_blank" rel="noopener" data-district="კრწანისი" data-area="91.0" data-price="212030.0">
+  <div class="top-row">
+    <div class="area">91 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">212 030$</div>
+  <div class="psqm">≈ 2 330$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 15/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173691" target="_blank" rel="noopener" data-district="ისანი" data-area="93.82" data-price="375280.0">
+  <div class="top-row">
+    <div class="area">93.82 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">375 280$</div>
+  <div class="psqm">≈ 4 000$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 4/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173744" target="_blank" rel="noopener" data-district="ისანი" data-area="94.44" data-price="191345.0">
+  <div class="top-row">
+    <div class="area">94.44 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">191 345$</div>
+  <div class="psqm">≈ 2 026$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 7/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173798" target="_blank" rel="noopener" data-district="ისანი" data-area="95.49" data-price="186645.0">
+  <div class="top-row">
+    <div class="area">95.49 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">186 645$</div>
+  <div class="psqm">≈ 1 955$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 6/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173740" target="_blank" rel="noopener" data-district="ისანი" data-area="97.6" data-price="224480.0">
+  <div class="top-row">
+    <div class="area">97.6 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">224 480$</div>
+  <div class="psqm">≈ 2 300$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 6/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/matiani/1173764" target="_blank" rel="noopener" data-district="დიდუბე" data-area="99.26" data-price="226313.0">
+  <div class="top-row">
+    <div class="area">99.26 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">226 313$</div>
+  <div class="psqm">≈ 2 280$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 28/32 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173766" target="_blank" rel="noopener" data-district="კრწანისი" data-area="101.0" data-price="224473.0">
+  <div class="top-row">
+    <div class="area">101 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">224 473$</div>
+  <div class="psqm">≈ 2 223$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 4/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/hisni/1173734" target="_blank" rel="noopener" data-district="ისანი" data-area="102.65" data-price="225830.0">
+  <div class="top-row">
+    <div class="area">102.65 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">225 830$</div>
+  <div class="psqm">≈ 2 200$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 19/36 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/chantan-by-biograpi/1173752" target="_blank" rel="noopener" data-district="დიდუბე" data-area="102.69" data-price="261860.0">
+  <div class="top-row">
+    <div class="area">102.69 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">261 860$</div>
+  <div class="psqm">≈ 2 550$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 3/8 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173774" target="_blank" rel="noopener" data-district="კრწანისი" data-area="102.8" data-price="225646.0">
+  <div class="top-row">
+    <div class="area">102.8 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">225 646$</div>
+  <div class="psqm">≈ 2 195$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 9/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/daira-by-biograpi/1173776" target="_blank" rel="noopener" data-district="კრწანისი" data-area="108.0" data-price="237060.0">
+  <div class="top-row">
+    <div class="area">108 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 კრწანისი</div>
+  <div class="price">237 060$</div>
+  <div class="psqm">≈ 2 195$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 9/28 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1084630" target="_blank" rel="noopener" data-district="საბურთალო" data-area="110.0" data-price="233000.0">
+  <div class="top-row">
+    <div class="area">110 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">233 000$</div>
+  <div class="psqm">≈ 2 118$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 10/14 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173702" target="_blank" rel="noopener" data-district="ისანი" data-area="114.04" data-price="570200.0">
+  <div class="top-row">
+    <div class="area">114.04 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">570 200$</div>
+  <div class="psqm">≈ 5 000$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 5/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/matiani/1173759" target="_blank" rel="noopener" data-district="დიდუბე" data-area="117.63" data-price="229380.0">
+  <div class="top-row">
+    <div class="area">117.63 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 დიდუბე</div>
+  <div class="price">229 380$</div>
+  <div class="psqm">≈ 1 950$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 12/32 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173731" target="_blank" rel="noopener" data-district="ისანი" data-area="141.16" data-price="705800.0">
+  <div class="top-row">
+    <div class="area">141.16 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">705 800$</div>
+  <div class="psqm">≈ 5 000$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 5/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/bare-by-biograpi/1173695" target="_blank" rel="noopener" data-district="ისანი" data-area="151.83" data-price="759150.0">
+  <div class="top-row">
+    <div class="area">151.83 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">759 150$</div>
+  <div class="psqm">≈ 5 000$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 5/5 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/greenhill-residence/191798" target="_blank" rel="noopener" data-district="ვაკე" data-area="158.5" data-price="364550.0">
+  <div class="top-row">
+    <div class="area">158.5 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">364 550$</div>
+  <div class="psqm">≈ 2 300$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 8/16 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1133237" target="_blank" rel="noopener" data-district="ვაკე" data-area="163.0" data-price="790000.0">
+  <div class="top-row">
+    <div class="area">163 მ²</div>
+    <span class="market-tag high">📈 მაღალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">790 000$</div>
+  <div class="psqm">≈ 4 847$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 7/14 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1116313" target="_blank" rel="noopener" data-district="ისანი" data-area="165.0" data-price="395000.0">
+  <div class="top-row">
+    <div class="area">165 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ისანი</div>
+  <div class="price">395 000$</div>
+  <div class="psqm">≈ 2 394$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 10/21 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/greenhill-residence/191796" target="_blank" rel="noopener" data-district="ვაკე" data-area="174.1" data-price="348200.0">
+  <div class="top-row">
+    <div class="area">174.1 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">348 200$</div>
+  <div class="psqm">≈ 2 000$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 7/16 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/metropol-kavtaradze/191962" target="_blank" rel="noopener" data-district="ვაკე" data-area="187.4" data-price="267000.0">
+  <div class="top-row">
+    <div class="area">187.4 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">267 000$</div>
+  <div class="psqm">≈ 1 425$ / მ²</div>
+  <div class="details"><span>4 ოთახი · 9/25 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/green-diamond/860297" target="_blank" rel="noopener" data-district="საბურთალო" data-area="207.0" data-price="245000.0">
+  <div class="top-row">
+    <div class="area">207 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">245 000$</div>
+  <div class="psqm">≈ 1 184$ / მ²</div>
+  <div class="details"><span>5 ოთახი · 20/20 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/1044750" target="_blank" rel="noopener" data-district="ვაკე" data-area="230.0" data-price="480000.0">
+  <div class="top-row">
+    <div class="area">230 მ²</div>
+    <span class="market-tag market">საბაზრო ფასი</span>
+  </div>
+  <div class="district">📍 ვაკე</div>
+  <div class="price">480 000$</div>
+  <div class="psqm">≈ 2 087$ / მ²</div>
+  <div class="details"><span>3 ოთახი · 5/6 სართ.</span><span>korter.ge</span></div>
+</a><a class="card" href="https://korter.ge/binebis-yidva-gayidva-tbilisi/axis-palace-2/1172022" target="_blank" rel="noopener" data-district="საბურთალო" data-area="296.7" data-price="470000.0">
+  <div class="top-row">
+    <div class="area">296.7 მ²</div>
+    <span class="market-tag low">📉 დაბალი ფასი</span>
+  </div>
+  <div class="district">📍 საბურთალო</div>
+  <div class="price">470 000$</div>
+  <div class="psqm">≈ 1 584$ / მ²</div>
+  <div class="details"><span>5 ოთახი · 24/24 სართ.</span><span>korter.ge</span></div>
+</a></div>
 </main>
 <footer>დემო/პირადი გამოყენებისთვის · მონაცემები არ ინახება წინა დღეებიდან · ფასი საბაზროსთან შედარებულია რაიონის მედიანურ მ²-ფასთან</footer>
 <script>
